@@ -1,0 +1,21 @@
+# Dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Runtime output
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+*.swp
+*~
