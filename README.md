@@ -26,7 +26,7 @@ This project provides a centralized dashboard to manage incidents efficiently.
 ![Cloud Incident Management Dashboard](screenshots/dashboard.png)
 
 ### Incident Form
-![Create Incident Form](screenshots/incident-form.png)
+![Create Incident Form](screenshots/Incident_Form.png)
 
 ## Technology Stack
 
