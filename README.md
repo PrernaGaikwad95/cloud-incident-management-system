@@ -174,30 +174,39 @@ The following operations were tested:
 
 ## AI-Assisted Development
 
-AI tools were used as development assistants during the project.
+I used Code0 (VS Code Extension) during the initial backend development. After reaching the free usage limit, I continued the remaining development manually and used Claude AI for assistance with the React frontend.
 
-### CodeZero
+### Code0 – Tasks and Verification
 
-CodeZero was used in Visual Studio Code to assist with:
+**1. Mongoose Schema Development**
+- Code0 helped generate the Mongoose schema for incident records.
+- I reviewed the fields and verified data storage through MongoDB operations.
+- **Outcome:** Incident data could be stored and retrieved successfully.
 
-1. Generating the Mongoose Incident schema.
-2. Creating Express CRUD API route structures.
-3. Implementing request validation.
-4. Handling invalid MongoDB IDs and API errors.
-5. Assisting with backend configuration.
+**2. Express CRUD API Development**
+- Code0 assisted in generating Express CRUD route structures.
+- I tested the GET, POST, PUT and DELETE endpoints using PowerShell.
+- **Outcome:** The main incident management API operations worked successfully.
 
-### Claude AI
+**3. API Validation and Error Handling**
+- Code0 assisted with request validation and handling invalid MongoDB IDs and API errors.
+- I tested API requests and checked their responses.
+- **Outcome:** Common API errors were handled appropriately.
 
-Claude AI was used to assist in generating the React frontend structure and UI components, including the dashboard, incident form, incident table, and statistics cards.
+**4. Backend Configuration**
+- Code0 assisted with backend configuration and setup.
+- I independently started the server, verified the MongoDB Atlas connection and checked Git ignore configuration.
+- **Outcome:** The backend connected successfully to MongoDB Atlas, and environment credentials were excluded from Git.
 
-AI-generated code was integrated, reviewed, and tested during development.
+### Development After Code0 Usage Limit
 
-## Limitations and Future Improvements
+After reaching the free usage limit of Code0 (51/50 requests), I continued development manually. I used Claude AI to assist with the React frontend structure and components.
 
-- User authentication and role-based access control.
-- Integration with real-time cloud monitoring services.
-- Automated incident alerts and email notifications.
-- Incident activity history and reporting.
+I integrated the frontend with the backend, tested CRUD workflows through the UI, verified database operations and debugged issues during development.
+
+### Independent Learning
+
+I reviewed and tested the implementation rather than relying blindly on AI-generated code. This helped me understand the application architecture, API communication, database integration and debugging process.
 
 ## Conclusion
 
